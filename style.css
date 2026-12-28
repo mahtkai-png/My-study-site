@@ -1,5 +1,11 @@
 @charset "utf-8";
 
 .mainvisial{
-    margin: 30 auto;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.link{
+    display: flex;
+    flex-direction: column;
 }
