@@ -1,11 +1,19 @@
 @charset "utf-8";
 
 .mainvisial{
-    max-width: 1200px;
+    max-width: 1000px;
     margin: 0 auto;
+}
+
+#img-main{
+    display: block;
 }
 
 .link{
     display: flex;
-    flex-direction: column;
+}
+
+.link li{
+    text-decoration: none;
+    list-style: none;
 }
