@@ -2,12 +2,7 @@
 
 body{
     color: #333;
-}
-
-.mainvisual{
-    max-width: 1000px;
-    margin: 0 auto;
-    padding: 0 18;
+    font-size: 100%;
 }
 
 #img-main{
@@ -24,5 +19,5 @@ body{
     display: flex;
     text-decoration: none;
     list-style: none;
-    color: #333;
+    color: #333 !important
 }
