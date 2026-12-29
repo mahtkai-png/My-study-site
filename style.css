@@ -1,5 +1,10 @@
 @charset "utf-8";
 
+body{
+    max-width: 1000px;
+    color: #333;
+}
+
 .mainvisial{
     max-width: 1000px;
     margin: 0 auto;
@@ -16,4 +21,5 @@
 .link li{
     text-decoration: none;
     list-style: none;
+    color: #333;
 }
