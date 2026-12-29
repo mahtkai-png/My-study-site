@@ -8,12 +8,12 @@ body{
 #img-main{
     display: block;
     width: 90vw;
-    margin: 0 auto;
+    margin: 20px auto;
 }
 
 .link{
     display: flex;
-    font-size: 10px;
+    font-size: 15px;
 }
 
 .link-a li{
@@ -21,9 +21,8 @@ body{
 }
 
 .link h1{
-    background-color: aqua;
     margin-left: 5vw;
-    margin-left: 0px;
+    font-size: 15px;
 }
 
 .link-a{
