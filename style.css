@@ -14,6 +14,7 @@ body{
 .link{
     display: flex;
     font-size: 15px;
+    justify-content: flex-start;
 }
 
 .link-a li{
