@@ -12,6 +12,8 @@ body{
 
 #img-main{
     display: block;
+    width: 90vw;
+    margin: 40 auto 20;
 }
 
 .link{
@@ -19,6 +21,7 @@ body{
 }
 
 .link li{
+    display: flex;
     text-decoration: none;
     list-style: none;
     color: #333;
