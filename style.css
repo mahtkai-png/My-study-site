@@ -13,13 +13,16 @@ body{
 
 .link{
     display: flex;
+    font-size: 10px;
 }
 
 .link h1{
+    background-color: aqua;
     margin-left: 5vw;
 }
 
 .link-a{
+    background-color: red;
     display: flex;
     list-style: none;
 }
