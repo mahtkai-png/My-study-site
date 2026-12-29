@@ -16,9 +16,14 @@ body{
     font-size: 10px;
 }
 
+.link-a li{
+    padding: 20px;
+}
+
 .link h1{
     background-color: aqua;
     margin-left: 5vw;
+    margin-left: 0px;
 }
 
 .link-a{
