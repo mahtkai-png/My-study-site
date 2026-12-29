@@ -16,12 +16,15 @@ body{
 }
 
 .link h1{
-    margin-left: 10vw;
+    margin-left: 5vw;
 }
 
 .link-a{
     display: flex;
-    text-decoration: none;
     list-style: none;
-    color: #333 !important
+}
+
+.link-a a{
+    text-decoration: none;
+    color: #333;
 }
