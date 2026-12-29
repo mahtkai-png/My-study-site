@@ -15,6 +15,10 @@ body{
     display: flex;
 }
 
+.link h1{
+    margin-left: 10vw;
+}
+
 .link-a{
     display: flex;
     text-decoration: none;
