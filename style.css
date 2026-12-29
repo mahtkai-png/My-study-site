@@ -12,6 +12,8 @@ body{
 }
 
 .link{
+    margin-top: 0px;
+    margin-bottom: 0px;
     display: flex;
     font-size: 15px;
     justify-content: flex-start !important ;
