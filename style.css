@@ -13,14 +13,14 @@ body{
 #img-main{
     display: block;
     width: 90vw;
-    margin: 40 auto 20;
+    margin: 40 auto 20 auto;
 }
 
 .link{
     display: flex;
 }
 
-.link li{
+.link-a{
     display: flex;
     text-decoration: none;
     list-style: none;
