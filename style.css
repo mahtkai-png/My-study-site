@@ -22,18 +22,18 @@ body{
 .link h1 {
     margin: 0;
     font-size: 15px;
-    padding-left: 10px;
+    padding-right: 10px;
 }
 
 .link-a {
   display: flex;
   list-style: none;
   margin: 0;
-  padding: 0px 10px 0px 0px;
+  padding: 0;
 }
 
 .link-a li {
-  padding: 0;
+  padding-left: 10px;
 }
 
 .link-a a {
