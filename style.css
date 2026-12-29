@@ -27,7 +27,6 @@ body{
 }
 
 .link-a{
-    background-color: red;
     display: flex;
     list-style: none;
 }
