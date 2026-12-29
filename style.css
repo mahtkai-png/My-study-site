@@ -22,7 +22,7 @@ body{
 .link h1 {
     margin: 0;
     font-size: 15px;
-    padding-right: 10px;
+    padding-right: 15px;
 }
 
 .link-a {
@@ -33,7 +33,7 @@ body{
 }
 
 .link-a li {
-  padding-left: 10px;
+  padding-left: 15px;
 }
 
 .link-a a {
