@@ -43,7 +43,7 @@ body{
 
 main{
     font-size: 12px;
-    max-width: 1050px;
+    max-width: 1000px;
     margin: 0 auto;
 }
 
@@ -61,6 +61,7 @@ main{
 }
 
 .image{
+    display: block;
     width: 50%;
     height: auto;
 }
