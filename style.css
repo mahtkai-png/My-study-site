@@ -46,7 +46,7 @@ main{
     margin: 0 auto;
 }
 
-#concept{
+.main-text{
     display: flex;
     margin: 50px 0px;
 }
