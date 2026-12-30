@@ -61,7 +61,6 @@ main{
 }
 
 .image{
-    display: block;
     max-width: 500px;
     height: auto;
 }
