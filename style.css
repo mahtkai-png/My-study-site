@@ -61,11 +61,12 @@ main{
 }
 
 .image{
-    max-width: 500px;
+    width: 50%;
     height: auto;
 }
 
 figcaption{
     margin: auto;
+    width: 50%;
     padding: 0px;
 }
