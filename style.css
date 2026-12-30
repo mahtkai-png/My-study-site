@@ -42,6 +42,7 @@ body{
 }
 
 main{
+    font-size: 1rem;
     max-width: 1000px;
     margin: 0 auto;
 }
@@ -49,6 +50,14 @@ main{
 .main-text{
     display: flex;
     margin: 50px 0px;
+}
+
+.main-text small{
+    font-size: 8px;
+}
+
+.main-text p {
+    font-size: 10px;
 }
 
 .image{
