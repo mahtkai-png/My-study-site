@@ -48,10 +48,14 @@ main{
 
 #concept{
     display: flex;
-    padding: 100px 100px;
+    padding: 100px;
 }
 
 .image{
     width: 500px;
     height: auto;
+}
+
+figcaption{
+    margin: ;
 }
