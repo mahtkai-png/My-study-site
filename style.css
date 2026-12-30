@@ -47,4 +47,10 @@ main{
 
 #concept{
     display: flex;
+    padding-bottom: 40px;
+}
+
+.image{
+    width: 500px;
+    height: auto;
 }
