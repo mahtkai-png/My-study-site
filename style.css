@@ -62,12 +62,12 @@ main{
 
 .image{
     display: block;
-    width: 50%;
+    max-width: 500px;
     height: auto;
 }
 
 figcaption{
     margin: auto;
-    width: 50%;
+    min-width: 500px;
     padding: 0px;
 }
