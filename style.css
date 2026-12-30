@@ -48,7 +48,7 @@ main{
 
 #concept{
     display: flex;
-    padding: 50px 0px;
+    margin: 50px 0px;
 }
 
 .image{
