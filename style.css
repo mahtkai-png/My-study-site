@@ -5,6 +5,11 @@ body{
     font-size: 100%;
 }
 
+image{
+    max-width: 100%;
+    vertical-align: bottom;
+}
+
 #img-main{
     display: block;
     width: 90vw;
