@@ -50,6 +50,9 @@ main{
     font-size: 12px;
     max-width: 1000px;
     margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
 .main-text{
@@ -64,13 +67,13 @@ main{
     font-size: 15px;
 }
 
-.image{
-    max-width: 500px;
+.images{
+    width: 50%;
     height: auto;
 }
 
 figcaption{
     margin: auto;
-    min-width: 500px;
+    width: 50%;
     padding: 0px;
 }
