@@ -48,11 +48,12 @@ img{
 
 main{
     font-size: 12px;
+    max-width: 1000px;
+    margin: 0 auto;
 }
 
 .main-text{
     display: flex;
-    align-items: center;
     margin-bottom: 60px;
 }
 
