@@ -65,13 +65,13 @@ main{
     font-size: 15px;
 }
 
-.images{
+.main-text figure,
+.main-text .image{
     width: 50%;
-    height: auto;
+    margin: 0;
 }
 
-figcaption{
-    margin: auto;
+.main-text figcaption{
     width: 50%;
-    padding: 0px;
+    padding: 0 5%;
 }
