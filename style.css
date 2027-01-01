@@ -74,6 +74,7 @@ main{
     margin: 0;
 }
 .main-text figcaption{
+    box-sizing: border-box;
     width: 50%;
     padding: 0 7%;
 }
