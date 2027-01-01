@@ -76,9 +76,6 @@ main{
 .main-text figcaption{
     box-sizing: border-box;
     width: 50%;
-    padding: 0 7%;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
+    padding: 20% 7%;
 
 }
