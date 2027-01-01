@@ -75,5 +75,5 @@ main{
 }
 .main-text figcaption{
     width: 50%;
-    margin-left: 100px;
+    padding: 0 7%;
 }
