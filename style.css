@@ -47,9 +47,10 @@ img{
 }
 
 main{
+
     font-size: 12px;
     max-width: 1000px;
-    margin: 0 auto;
+    margin: 80 auto;
     background-color: red;
 }
 
@@ -72,10 +73,5 @@ main{
 }
 .main-text figcaption{
     width: 50%;
-    margin: auto;
-    padding: auto;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
+    padding-left: 100px;
 }
