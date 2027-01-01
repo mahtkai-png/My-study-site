@@ -70,4 +70,5 @@ main{
 }
 .main-text figcaption{
     width: 50%;
+    margin: auto;
 }
