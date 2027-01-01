@@ -68,6 +68,7 @@ main{
 
 .main-text figure{
     width: 50%;
+    margin: 0;
 }
 .main-text figcaption{
     width: 50%;
